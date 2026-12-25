@@ -101,6 +101,8 @@ Devuelve:
 }
 ```
 
+Las imagenes y los videos publicados con la duracion normal (7 dias o mas) siguen abriendo despues de esa fecha, porque las tiendas guardan el enlace. Los documentos y los enlaces pedidos por menos tiempo vencen.
+
 ### Abrir URL publica
 
 ```http
